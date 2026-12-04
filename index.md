@@ -23,5 +23,5 @@ Want to know more? Check out my [about page](./about).
 <details>
 <summary>Do NOT click this </summary>
 
-You clicked it. Bold of you. Enjoy your winter break! 🎉
+Surely I pass this class.🤔
 </details>
