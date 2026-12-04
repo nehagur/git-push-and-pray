@@ -1,6 +1,6 @@
 # About Me
 
-Hi, I'm **Neha Gur**! I'm a 4th studying Math-CS at UCSD.
+Hi, I'm **Neha Gur**! I'm a 4th year studying Math-CS at UCSD.
 
 ## Fun Facts
 - I can speak 5 languages.
